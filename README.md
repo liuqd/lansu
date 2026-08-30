@@ -52,3 +52,7 @@ https://bilibili.com/video/BV1JztH6PEMH/
 ## 一句话总结
 **澜序AI：把故事， orderly 地变成短剧。**
 更多操作说明见 [澜序AI用户手册](./澜序AI用户手册.md)。
+
+##界面
+<img width="2584" height="1560" alt="image" src="https://github.com/user-attachments/assets/2f6308ca-1333-4a73-9dc3-1bc98a018854" />
+
