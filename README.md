@@ -2,6 +2,9 @@
 **软件包下载地址**
 https://github.com/liuqd/lansu/releases/tag/v0.1.0-pre
 
+**样例视频**
+https://bilibili.com/video/BV1JztH6PEMH/
+
 **一句话创意，也能变成可发布的动漫短剧。**
 澜序AI 是面向个人创作者的 **AI 动漫短剧工作站**：输入合规小说、上传 TXT，或只用一句故事梗概，即可自动完成从剧本、分镜、静帧、配音、口型视频到成片 MP4 的全流程，竖屏/横屏均可，支持多季连载。
 ---
